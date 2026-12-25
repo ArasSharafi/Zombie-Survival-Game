@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://xepbmy67mvwa"]
+
+[ext_resource type="Script" uid="uid://vpmdlf36ecdv" path="res://Scripts/Items/Ammo/AmmoPickup.gd" id="1_oqn44"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n3eqf"]
+size = Vector2(10, 10)
+
+[node name="Ammo" type="Area2D" unique_id=1425946573]
+script = ExtResource("1_oqn44")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=417053609]
+shape = SubResource("RectangleShape2D_n3eqf")
+
+[node name="Visual" type="Node2D" parent="." unique_id=2135498776]

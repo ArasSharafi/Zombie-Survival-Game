@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bq3dqkxrcukvd"]
+
+[ext_resource type="Script" uid="uid://drw1ormpsetfa" path="res://Scripts/Zombies/Base/Zombie.gd" id="1_57h6u"]
+
+[node name="Zombie" type="CharacterBody2D" unique_id=1966367439]
+script = ExtResource("1_57h6u")
+
+[node name="Visual" type="Node2D" parent="." unique_id=263549274]

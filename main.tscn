@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ugnevdq8evn0"]
+
+[ext_resource type="Script" uid="uid://bau1voex62oh7" path="res://Scripts/Environment/Main.gd" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://cdjde0arwrrux" path="res://Scenes/Player/Player.tscn" id="2_0xm2m"]
+
+[node name="Main" type="Node2D" unique_id=1069958490]
+script = ExtResource("1_ig7tw")
+
+[node name="Ground" type="Node2D" parent="." unique_id=279712291]
+
+[node name="Floor" type="Polygon2D" parent="Ground" unique_id=684002618]
+
+[node name="Grid" type="Node2D" parent="Ground" unique_id=1765100931]
+
+[node name="Walls" type="Node2D" parent="." unique_id=1127379162]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=828460610]
+enabled = false
+
+[node name="Player" parent="." unique_id=611418202 instance=ExtResource("2_0xm2m")]
+position = Vector2(800, 500)

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cnoqh2k8st7ni"]
+
+[ext_resource type="Script" uid="uid://buvfbyj4ys61u" path="res://Scripts/Environment/Doors/Door.gd" id="1_ba8gm"]
+
+[node name="Door" type="Node2D" unique_id=1851966781]
+script = ExtResource("1_ba8gm")
+
+[node name="SpawnPoint" type="Marker2D" parent="." unique_id=2119034494]

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dsvfrkr6qtbpy"]
+
+[ext_resource type="Script" uid="uid://b01v2q7v7u7nr" path="res://Scripts/Environment/Windows/Window.gd" id="1_mvsta"]
+
+[node name="Window" type="Node2D" unique_id=586067146]
+script = ExtResource("1_mvsta")
+
+[node name="SpawnPoint" type="Marker2D" parent="." unique_id=1146645789]
